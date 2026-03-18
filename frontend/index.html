@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Lab Task Assignments</h1>
+
+        <div class="card">
+            <div class="form-group">
+                <input type="hidden" id="editId"> 
+                <input id="taskTitle" type="text" placeholder="Task Title (e.g. Lab 01)">
+                <input id="studentName" type="text" placeholder="Student Name">
+                <button id="submitBtn" onclick="handleSubmit()" class="btn-add">Add Task</button>
+                <button id="cancelBtn" onclick="resetForm()" style="display:none;">Cancel</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Task Title</th>
+                        <th>Student</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="taskTable"></tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
